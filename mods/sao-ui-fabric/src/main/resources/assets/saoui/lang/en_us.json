@@ -1,0 +1,18 @@
+{
+  "key.categories.saoui": "SAO: Aincrad UI & Map",
+  "key.saoui.minimap": "Toggle 3D VR Mini-Map",
+  "key.saoui.fullmap": "Open Aincrad Field Map",
+  "key.saoui.uiedit": "SAO UI Layout Editor",
+  "key.saoui.skill_1": "Sword Skill 1",
+  "key.saoui.skill_2": "Sword Skill 2",
+  "item.saoui.sao_one_handed_sword": "Elucidator",
+  "item.saoui.sao_dark_repulser": "Dark Repulser",
+  "item.saoui.sao_one_handed_dagger": "Voidfang",
+  "item.saoui.sao_katana": "Crimson Blade",
+  "item.saoui.sao_greatsword": "Black Iron Greatsword",
+  "item.saoui.sao_greataxe": "Skyrend",
+  "item.saoui.sao_spear": "Frostlance",
+  "item.saoui.sao_scythe": "Soulreaper",
+  "item.saoui.sao_rapier": "Lambent Light",
+  "key.saoui.sheath": "Sheath / Unsheath Weapon"
+}

@@ -1,0 +1,38 @@
+{
+  "sao_menu_click": { "sounds": [ "saoui:sao_menu_click" ] },
+  "sao_menu_open": { "sounds": [ "saoui:sao_menu_open" ] },
+  "sao_menu_close": { "sounds": [ "saoui:sao_menu_close" ] },
+  "sao_panel_open": { "sounds": [ "saoui:sao_panel_open" ] },
+  "sao_confirm": { "sounds": [ "saoui:sao_confirm" ] },
+  "sao_particles_death": { "sounds": [ "saoui:sao_particles_death" ] },
+  "sao_dash": { "sounds": [ "saoui:sao_dash" ] },
+
+  "ef_whoosh": { "sounds": [ "saoui:ef/whoosh" ] },
+  "ef_whoosh_small": { "sounds": [ "saoui:ef/whoosh_small" ] },
+  "ef_whoosh_sharp": { "sounds": [ "saoui:ef/whoosh_sharp" ] },
+  "ef_whoosh_hard": { "sounds": [ "saoui:ef/whoosh_hard" ] },
+  "ef_whoosh_rod": { "sounds": [ "saoui:ef/whoosh_rod" ] },
+  "ef_whoosh_light": { "sounds": [ "saoui:ef/whoosh_light_1", "saoui:ef/whoosh_light_2", "saoui:ef/whoosh_light_3", "saoui:ef/whoosh_light_4" ] },
+  "ef_whoosh_heavy": { "sounds": [ "saoui:ef/whoosh_heavy_1", "saoui:ef/whoosh_heavy_2", "saoui:ef/whoosh_heavy_3", "saoui:ef/whoosh_heavy_4" ] },
+  "ef_tachi_swing": { "sounds": [ "saoui:ef/tachi_swing_1", "saoui:ef/tachi_swing_2", "saoui:ef/tachi_swing_3", "saoui:ef/tachi_swing_4", "saoui:ef/tachi_swing_5", "saoui:ef/tachi_swing_6" ] },
+  "ef_yoto_swing": { "sounds": [ "saoui:ef/yoto_swing_1", "saoui:ef/yoto_swing_2", "saoui:ef/yoto_swing_3", "saoui:ef/yoto_swing_4", "saoui:ef/yoto_swing_5" ] },
+  "ef_giant_scythe_swing": { "sounds": [ "saoui:ef/giant_scythe_swing_1", "saoui:ef/giant_scythe_swing_2", "saoui:ef/giant_scythe_swing_3", "saoui:ef/giant_scythe_swing_4", "saoui:ef/giant_scythe_swing_5" ] },
+
+  "ef_blade_hit": { "sounds": [ "saoui:ef/blade_hit1", "saoui:ef/blade_hit2", "saoui:ef/blade_hit3" ] },
+  "ef_blunt_hit": { "sounds": [ "saoui:ef/blunt_hit1", "saoui:ef/blunt_hit2", "saoui:ef/blunt_hit3" ] },
+  "ef_blunt_hard": { "sounds": [ "saoui:ef/blunt_hit_hard" ] },
+  "ef_clash": { "sounds": [ "saoui:ef/clash" ] },
+  "ef_parry": { "sounds": [ "saoui:ef/parry1", "saoui:ef/parry2", "saoui:ef/parry3", "saoui:ef/parry4" ] },
+
+  "ef_sword_in": { "sounds": [ "saoui:ef/sword_in" ] },
+  "ef_katana_in": { "sounds": [ "saoui:ef/yamato_in", "saoui:ef/mortalblade_swordin" ] },
+  "ef_katana_out": { "sounds": [ "saoui:ef/yamato", "saoui:ef/mortalblade_swordout" ] },
+
+  "ef_slam_heavy": { "sounds": [ "saoui:ef/slam_heavy" ] },
+  "ef_slam_light": { "sounds": [ "saoui:ef/slam_light" ] },
+  "ef_arcslash": { "sounds": [ "saoui:ef/arcslash" ] },
+  "ef_eviscerate": { "sounds": [ "saoui:ef/eviscerate" ] },
+  "ef_blade_rush": { "sounds": [ "saoui:ef/blade_rush" ] },
+  "ef_neutralize_mobs": { "sounds": [ "saoui:ef/neutralize_mobs" ] },
+  "ef_neutralize_bosses": { "sounds": [ "saoui:ef/neutralize_bosses" ] }
+}

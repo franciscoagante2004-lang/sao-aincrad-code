@@ -1,0 +1,24 @@
+# Node / Electron Launcher
+launcher/node_modules/
+launcher/dist/
+launcher/dist-electron/
+launcher/release/
+*.log
+npm-debug.log*
+
+# Java / Forge Mod
+mods/**/build/
+mods/**/.gradle/
+mods/**/run/
+mods/**/out/
+*.class
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Raw Modly 3D GLB exports (optimized OBJs/textures are tracked in mods/)
+assets/modly_exports/

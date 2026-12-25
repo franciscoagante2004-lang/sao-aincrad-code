@@ -1,0 +1,60 @@
+{
+  "name": "sao-aincrad-launcher",
+  "version": "1.0.0",
+  "description": "Custom Minecraft 1.21.4 Fabric Launcher for Sword Art Online — Aincrad Edition",
+  "main": "dist-electron/main.cjs",
+  "author": "Aincrad Dev Team",
+  "license": "MIT",
+  "scripts": {
+    "dev": "concurrently -k \"npm run dev:vite\" \"npm run dev:electron\"",
+    "dev:vite": "vite --host 127.0.0.1 --port 5173 --strictPort",
+    "dev:electron": "npm run build:electron && wait-on http-get://127.0.0.1:5173 && electron .",
+    "build:electron": "node scripts/build-electron.mjs",
+    "build:web": "vite build",
+    "build": "npm run build:web && npm run build:electron",
+    "dist": "npm run build && electron-builder --win"
+  },
+  "dependencies": {
+    "lucide-react": "^0.460.0",
+    "minecraft-launcher-core": "^3.18.2",
+    "msmc": "^5.0.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.0",
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.1",
+    "wait-on": "^8.0.1"
+  },
+  "build": {
+    "appId": "com.aincrad.saolauncher",
+    "productName": "SAO Aincrad Launcher",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*",
+      "public/default-manifest.json",
+      "public/icon.png"
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ],
+      "artifactName": "SAO-Aincrad-Launcher.exe"
+    }
+  }
+}

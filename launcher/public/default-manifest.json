@@ -1,0 +1,33 @@
+{
+  "packName": "SAO: Aincrad",
+  "packVersion": "0.3.0-forge-1.20.1",
+  "minecraftVersion": "1.20.1",
+  "forgeVersion": "47.4.4",
+  "currentFloor": "Floor 1 — Town of Beginnings",
+  "serverHost": "play.aincrad-sao.net",
+  "serverPort": 25565,
+  "mods": [],
+  "news": [
+    {
+      "id": "news-1",
+      "date": "2026-12-11",
+      "tag": "COMBATE",
+      "title": "Sistema de Combate Próprio de Aincrad",
+      "summary": "Base do launcher pronta para distribuir os nossos mods originais de combate 1.20.1 Forge: dodge, parry, postura e Sword Skills."
+    },
+    {
+      "id": "news-2",
+      "date": "2026-12-11",
+      "tag": "DEV PIPELINE",
+      "title": "Auto-Sync + Modo Dev Ativado",
+      "summary": "Adiciona os teus ficheiros .jar compilados na pasta mods/ para testar localmente ou publica-os no manifest.json remoto."
+    },
+    {
+      "id": "news-3",
+      "date": "2026-12-11",
+      "tag": "FLOOR 1",
+      "title": "Preparação do Andar 1 — Town of Beginnings",
+      "summary": "Sistema de duelos PvP, zonas seguras e primeiro Boss de Andar em planeamento para a versão Alpha."
+    }
+  ]
+}

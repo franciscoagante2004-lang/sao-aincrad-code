@@ -1,0 +1,37 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.aincrad.ui.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "LivingEntityMixin"
+  ],
+  "client": [
+    "CameraMixin",
+    "ClientInputSprintMixin",
+    "ConnectScreenMixin",
+    "DeathScreenMixin",
+    "EntityCameraMixin",
+    "EntityRendererMixin",
+    "FirstPersonHandMixin",
+    "GuiHeartsMixin",
+    "HumanoidMobAnimMixin",
+    "LevelLoadingScreenMixin",
+    "LivingEntityRendererMixin",
+    "LoadingOverlayMixin",
+    "LocalPlayerSprintMixin",
+    "MinecraftClientMixin",
+    "MouseHandlerMixin",
+    "ParticleEngineMixin",
+    "PlayerFovMixin",
+    "PlayerRendererMixin",
+    "ProgressScreenMixin",
+    "ReceivingLevelScreenMixin",
+    "ScreenBackgroundMixin",
+    "SlotAccessor",
+    "SmoothFontMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

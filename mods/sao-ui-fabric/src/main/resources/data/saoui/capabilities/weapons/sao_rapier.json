@@ -1,0 +1,1 @@
+{ "type": "saoui:sao_rapier", "attributes": { "common": { "impact": 1.6, "armor_negation": 25.0, "max_strikes": 3 } } }

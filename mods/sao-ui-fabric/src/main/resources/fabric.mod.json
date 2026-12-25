@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "saoui",
+  "version": "${version}",
+  "name": "SAO: Aincrad",
+  "description": "Sword Art Online: Aincrad — Custom Lightweight Combat & Animation Engine, 14 SAO 3D Weapons, Skills, HD Field Map, Illfang Boss & SAO UI.",
+  "authors": [
+    "Aincrad Dev Team"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.aincrad.ui.SaoUiFabricMod"
+    ],
+    "client": [
+      "com.aincrad.ui.SaoUiFabricClient"
+    ]
+  },
+  "mixins": [
+    "saoui.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
